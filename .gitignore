@@ -1,0 +1,13 @@
+# 运行时
+data/设备缓存.json
+*.json.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
